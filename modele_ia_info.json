@@ -1,6 +1,6 @@
 {
- "date": "01/11/2026 04:29",
- "lignes": 665447,
+ "date": "01/12/2026 05:54",
+ "lignes": 672103,
  "paires": [
   "BTC-EUR",
   "ETH-EUR",
@@ -17,7 +17,7 @@
   "BCH-EUR",
   "UNI-EUR"
  ],
- "seuil_signal": 0.0175605573641204,
+ "seuil_signal": 0.013506178162049558,
  "horizon_h": 72,
  "sklearn": "1.9.1"
 }
