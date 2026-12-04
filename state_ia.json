@@ -1,23 +1,70 @@
 {
- "cash": 995.4481746081902,
- "positions": {},
+ "cash": 498.2215625915649,
+ "positions": {
+  "UNI-EUR": {
+   "qty": 28.486365652434554,
+   "entry": 3.477,
+   "t_open": 1796428090,
+   "mise": 99.54481746081903,
+   "dernier_prix": 3.477
+  },
+  "DOT-EUR": {
+   "qty": 211.2173454807514,
+   "entry": 0.4687,
+   "t_open": 1796428090,
+   "mise": 99.49504505208863,
+   "dernier_prix": 0.4687
+  },
+  "DOGE-EUR": {
+   "qty": 2273.62295592635,
+   "entry": 0.04352,
+   "t_open": 1796428090,
+   "mise": 99.44529752956258,
+   "dernier_prix": 0.04352
+  },
+  "ATOM-EUR": {
+   "qty": 112.82066735842322,
+   "entry": 0.8766,
+   "t_open": 1796428090,
+   "mise": 99.3955748807978,
+   "dernier_prix": 0.8766
+  },
+  "SOL-EUR": {
+   "qty": 1.8387118249235606,
+   "entry": 53.76,
+   "t_open": 1796428090,
+   "mise": 99.3458770933574,
+   "dernier_prix": 53.76
+  }
+ },
  "trades": [
   "LINK-EUR ouvert a 9.955",
   "LINK-EUR ferme (72h) a 9.982 : -0.7%",
   "DOT-EUR ouvert a 0.6872",
   "AVAX-EUR ouvert a 6.396",
   "DOT-EUR ferme (72h) a 0.6577 : -5.2%",
-  "AVAX-EUR ferme (72h) a 6.553 : +1.4%"
+  "AVAX-EUR ferme (72h) a 6.553 : +1.4%",
+  "UNI-EUR ouvert a 3.477",
+  "DOT-EUR ouvert a 0.4687",
+  "DOGE-EUR ouvert a 0.04352",
+  "ATOM-EUR ouvert a 0.8766",
+  "SOL-EUR ouvert a 53.76"
  ],
  "nb_trades": 3,
  "nb_gagnants": 1,
- "last_t": 1796396400,
+ "last_t": 1796421600,
  "pic": 1006.4576778119532,
  "baisse_max_pct": -1.93,
  "btc_depart": 71781.6,
- "valeur_totale": 995.45,
- "positions_ouvertes": [],
+ "valeur_totale": 992.96,
+ "positions_ouvertes": [
+  "ATOM-EUR",
+  "DOGE-EUR",
+  "DOT-EUR",
+  "SOL-EUR",
+  "UNI-EUR"
+ ],
  "seuil_signal": 0.01351,
  "modele_date": "01/12/2026 05:54",
- "bitcoin_depuis_depart_pct": -34.94
+ "bitcoin_depuis_depart_pct": -41.19
 }
