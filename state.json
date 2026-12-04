@@ -54,7 +54,7 @@
   "VENTE STOP LOSS a 48913"
  ],
  "valeur_totale": 287.87,
- "dernier_prix": 48913.43,
+ "dernier_prix": 47279.99,
  "prix_achat": null,
- "attente_signal": true
+ "attente_signal": false
 }
