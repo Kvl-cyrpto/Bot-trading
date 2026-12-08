@@ -1,40 +1,12 @@
 {
- "cash": 498.2215625915649,
+ "cash": 909.2560796409422,
  "positions": {
-  "UNI-EUR": {
-   "qty": 28.486365652434554,
-   "entry": 3.477,
-   "t_open": 1796428090,
-   "mise": 99.54481746081903,
-   "dernier_prix": 3.5916
-  },
-  "DOT-EUR": {
-   "qty": 211.2173454807514,
-   "entry": 0.4687,
-   "t_open": 1796428090,
-   "mise": 99.49504505208863,
-   "dernier_prix": 0.4736
-  },
   "DOGE-EUR": {
-   "qty": 2273.62295592635,
-   "entry": 0.04352,
-   "t_open": 1796428090,
-   "mise": 99.44529752956258,
-   "dernier_prix": 0.04506
-  },
-  "ATOM-EUR": {
-   "qty": 112.82066735842322,
-   "entry": 0.8766,
-   "t_open": 1796428090,
-   "mise": 99.3955748807978,
-   "dernier_prix": 0.9753
-  },
-  "SOL-EUR": {
-   "qty": 1.8387118249235606,
-   "entry": 53.76,
-   "t_open": 1796428090,
-   "mise": 99.3458770933574,
-   "dernier_prix": 56.33
+   "qty": 2260.9831540029427,
+   "entry": 0.04446,
+   "t_open": 1796703298,
+   "mise": 101.02845329343802,
+   "dernier_prix": 0.04446
   }
  },
  "trades": [
@@ -48,23 +20,25 @@
   "DOT-EUR ouvert a 0.4687",
   "DOGE-EUR ouvert a 0.04352",
   "ATOM-EUR ouvert a 0.8766",
-  "SOL-EUR ouvert a 53.76"
+  "SOL-EUR ouvert a 53.76",
+  "UNI-EUR ferme (72h) a 3.614 : +2.9%",
+  "DOT-EUR ferme (72h) a 0.4865 : +2.8%",
+  "DOGE-EUR ferme (72h) a 0.04446 : +1.1%",
+  "ATOM-EUR ferme (72h) a 0.953 : +7.6%",
+  "SOL-EUR ferme (72h) a 54.56 : +0.5%",
+  "DOGE-EUR ouvert a 0.04446"
  ],
- "nb_trades": 3,
- "nb_gagnants": 1,
- "last_t": 1796652000,
+ "nb_trades": 8,
+ "nb_gagnants": 6,
+ "last_t": 1796698800,
  "pic": 1026.3425835291448,
  "baisse_max_pct": -3.08,
  "btc_depart": 71781.6,
- "valeur_totale": 1016.62,
+ "valeur_totale": 1009.78,
  "positions_ouvertes": [
-  "ATOM-EUR",
-  "DOGE-EUR",
-  "DOT-EUR",
-  "SOL-EUR",
-  "UNI-EUR"
+  "DOGE-EUR"
  ],
  "seuil_signal": 0.01351,
  "modele_date": "01/12/2026 05:54",
- "bitcoin_depuis_depart_pct": -40.09
+ "bitcoin_depuis_depart_pct": -39.64
 }
