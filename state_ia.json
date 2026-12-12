@@ -23,7 +23,7 @@
  ],
  "nb_trades": 9,
  "nb_gagnants": 6,
- "last_t": 1796994000,
+ "last_t": 1797055200,
  "pic": 1026.3425835291448,
  "baisse_max_pct": -3.08,
  "btc_depart": 71781.6,
@@ -31,5 +31,5 @@
  "positions_ouvertes": [],
  "seuil_signal": 0.01351,
  "modele_date": "01/12/2026 05:54",
- "bitcoin_depuis_depart_pct": -40.68
+ "bitcoin_depuis_depart_pct": -38.56
 }
