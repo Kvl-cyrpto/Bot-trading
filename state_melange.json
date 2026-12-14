@@ -7,9 +7,9 @@
  "entry": 44413.05,
  "sl": 45301.311,
  "tp": 42636.528,
- "bars": 16,
+ "bars": 84,
  "bloque": null,
- "last_t": 1797221700,
+ "last_t": 1797282900,
  "pic": 1007.2056043420556,
  "baisse_max_pct": -69.53,
  "nb_trades": 128,
@@ -57,6 +57,6 @@
   "SHORT ouvert a 44413"
  ],
  "position": "short",
- "dernier_prix": 43767.98,
- "valeur_totale": 311.3
+ "dernier_prix": 43233.52,
+ "valeur_totale": 315.0
 }
