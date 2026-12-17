@@ -9,7 +9,7 @@
  "tp": 41692.2756,
  "bars": 19,
  "bloque": null,
- "last_t": 1797443100,
+ "last_t": 1797464700,
  "pic": 1005.6303847164412,
  "baisse_max_pct": -78.25,
  "nb_trades": 131,
@@ -57,6 +57,6 @@
   "LONG ferme (STOP) a 40466 : -2.0%"
  ],
  "position": "aucune",
- "dernier_prix": 39931.38,
+ "dernier_prix": 41203.85,
  "valeur_totale": 218.76
 }
