@@ -7,9 +7,9 @@
  "entry": 41157.55,
  "sl": 40334.399000000005,
  "tp": 42803.852000000006,
- "bars": 1,
+ "bars": 25,
  "bloque": null,
- "last_t": 1797464700,
+ "last_t": 1797486300,
  "pic": 1007.2056043420556,
  "baisse_max_pct": -69.53,
  "nb_trades": 134,
@@ -57,6 +57,6 @@
   "LONG ouvert a 41158"
  ],
  "position": "long",
- "dernier_prix": 41203.85,
- "valeur_totale": 312.11
+ "dernier_prix": 42201.88,
+ "valeur_totale": 319.67
 }
