@@ -7,9 +7,9 @@
  "entry": 42024.39,
  "sl": 42864.8778,
  "tp": 40343.4144,
- "bars": 1,
+ "bars": 30,
  "bloque": null,
- "last_t": 1797865200,
+ "last_t": 1797891300,
  "pic": 1007.2056043420556,
  "baisse_max_pct": -70.38,
  "nb_trades": 143,
@@ -57,6 +57,6 @@
   "SHORT ouvert a 42024"
  ],
  "position": "short",
- "dernier_prix": 42164.15,
- "valeur_totale": 306.25
+ "dernier_prix": 42137.63,
+ "valeur_totale": 306.45
 }
