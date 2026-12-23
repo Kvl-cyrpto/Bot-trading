@@ -9,7 +9,7 @@
  "tp": 42816.54,
  "bars": 57,
  "bloque": null,
- "last_t": 1797976800,
+ "last_t": 1797993000,
  "pic": 1005.6303847164412,
  "baisse_max_pct": -80.74,
  "nb_trades": 146,
@@ -57,6 +57,6 @@
   "LONG ferme (OBJECTIF) a 42817 : +1.0%"
  ],
  "position": "aucune",
- "dernier_prix": 45878.19,
+ "dernier_prix": 44090.55,
  "valeur_totale": 199.98
 }
