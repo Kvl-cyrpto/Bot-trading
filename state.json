@@ -54,7 +54,7 @@
   "VENTE TAKE PROFIT a 46230"
  ],
  "valeur_totale": 304.99,
- "dernier_prix": 46229.98,
+ "dernier_prix": 45194.0,
  "prix_achat": null,
- "attente_signal": true
+ "attente_signal": false
 }

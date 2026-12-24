@@ -1,21 +1,20 @@
 {
- "eur": 283.5145833908129,
- "pos": null,
- "qty": 0.0,
- "capital": 0.0,
- "mise": 275.356861026055,
- "entry": 43905.92,
- "sl": 43027.8016,
- "tp": 45662.1568,
- "bars": 69,
+ "eur": 0.0,
+ "pos": "long",
+ "qty": 0.006142879768868899,
+ "capital": 282.09701047385886,
+ "mise": 283.5145833908129,
+ "entry": 45922.6,
+ "sl": 45004.148,
+ "tp": 47759.504,
+ "bars": 10,
  "bloque": null,
- "last_t": 1798124400,
+ "last_t": 1798144200,
  "pic": 1007.2056043420556,
  "baisse_max_pct": -72.8,
  "nb_trades": 152,
  "nb_gagnants": 34,
  "trades": [
-  "SHORT ouvert a 42043",
   "SHORT ferme (OBJECTIF) a 40361 : +3.0%",
   "SHORT ouvert a 40302",
   "SHORT ferme (STOP) a 41108 : -3.0%",
@@ -54,9 +53,10 @@
   "SHORT ouvert a 43848",
   "SHORT ferme (SIGNAL) a 43906 : -1.1%",
   "LONG ouvert a 43906",
-  "LONG ferme (OBJECTIF) a 45662 : +3.0%"
+  "LONG ferme (OBJECTIF) a 45662 : +3.0%",
+  "LONG ouvert a 45923"
  ],
- "position": "aucune",
- "dernier_prix": 46229.98,
- "valeur_totale": 283.51
+ "position": "long",
+ "dernier_prix": 45194.0,
+ "valeur_totale": 277.62
 }
