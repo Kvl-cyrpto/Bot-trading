@@ -7,11 +7,11 @@
  "entry": 46350.5,
  "sl": 45886.995,
  "tp": 47277.51,
- "bars": 20,
+ "bars": 35,
  "bloque": null,
- "last_t": 1798397100,
+ "last_t": 1798410600,
  "pic": 1005.6303847164412,
- "baisse_max_pct": -84.21,
+ "baisse_max_pct": -84.26,
  "nb_trades": 160,
  "nb_gagnants": 43,
  "trades": [
@@ -57,6 +57,6 @@
   "LONG ouvert a 46350"
  ],
  "position": "long",
- "dernier_prix": 46885.41,
- "valeur_totale": 160.63
+ "dernier_prix": 46268.04,
+ "valeur_totale": 158.52
 }
