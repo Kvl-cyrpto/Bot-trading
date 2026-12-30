@@ -7,9 +7,9 @@
  "entry": 45228.48,
  "sl": 44323.9104,
  "tp": 47037.61920000001,
- "bars": 22,
+ "bars": 55,
  "bloque": null,
- "last_t": 1798609500,
+ "last_t": 1798639200,
  "pic": 1007.2056043420556,
  "baisse_max_pct": -76.84,
  "nb_trades": 164,
@@ -57,6 +57,6 @@
   "LONG ouvert a 45228"
  ],
  "position": "long",
- "dernier_prix": 45874.0,
- "valeur_totale": 237.66
+ "dernier_prix": 46008.9,
+ "valeur_totale": 238.36
 }
