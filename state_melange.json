@@ -9,7 +9,7 @@
  "tp": 43726.20479999999,
  "bars": 12,
  "bloque": null,
- "last_t": 1798671600,
+ "last_t": 1798678800,
  "pic": 1007.2056043420556,
  "baisse_max_pct": -77.39,
  "nb_trades": 166,
@@ -57,6 +57,6 @@
   "SHORT ferme (STOP) a 46459 : -3.0%"
  ],
  "position": "aucune",
- "dernier_prix": 46971.01,
+ "dernier_prix": 48487.68,
  "valeur_totale": 227.75
 }
