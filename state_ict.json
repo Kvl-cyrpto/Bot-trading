@@ -9,7 +9,7 @@
  "tp": 47439.9478,
  "bars": 38,
  "bloque": null,
- "last_t": 1798732800,
+ "last_t": 1798753500,
  "pic": 1005.6303847164412,
  "baisse_max_pct": -84.7,
  "nb_trades": 167,
@@ -57,6 +57,6 @@
   "SHORT ferme (OBJECTIF) a 47440 : +1.0%"
  ],
  "position": "aucune",
- "dernier_prix": 46809.98,
+ "dernier_prix": 46896.72,
  "valeur_totale": 156.3
 }
