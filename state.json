@@ -1,8 +1,7 @@
 {
- "eur": 0.0,
- "btc": 0.006307835907270668,
+ "eur": 293.31205786622604,
+ "btc": 0.0,
  "trades": [
-  "VENTE a 56062",
   "ACHAT a 52909",
   "VENTE a 54540",
   "ACHAT a 55588",
@@ -51,10 +50,11 @@
   "VENTE a 45113",
   "ACHAT a 45300",
   "VENTE TAKE PROFIT a 48488",
-  "ACHAT a 46897"
+  "ACHAT a 46897",
+  "VENTE a 46733"
  ],
- "valeur_totale": 295.82,
- "dernier_prix": 46896.72,
- "prix_achat": 46896.72,
+ "valeur_totale": 293.31,
+ "dernier_prix": 46733.3,
+ "prix_achat": null,
  "attente_signal": false
 }
